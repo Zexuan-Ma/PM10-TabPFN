@@ -1,0 +1,470 @@
+{
+  "protocol": "pm10_swiss_two_models_existing_environment_v2_20261109",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "fractions": [
+    10,
+    30,
+    50,
+    70,
+    100
+  ],
+  "candidate_limit": 32,
+  "tuning_seed": 42,
+  "candidate_generation_seed": 20261104,
+  "cv_folds": 3,
+  "neural_max_epochs": 200,
+  "neural_patience": 20,
+  "threads_per_worker": 2,
+  "bootstrap_repeats": 5000,
+  "analysis_seed": 42,
+  "ranking": {
+    "Road traffic": [
+      "EC",
+      "Ca2+",
+      "Fe",
+      "Cr",
+      "Sn"
+    ],
+    "Biomass burning": [
+      "OC",
+      "LGA",
+      "K",
+      "EC",
+      "K+"
+    ],
+    "Crustal": [
+      "Al",
+      "Ti",
+      "Fe",
+      "Ca2+",
+      "Sn"
+    ],
+    "Industrial": [
+      "NH4+",
+      "Cr",
+      "NO3-",
+      "Zn",
+      "Rb"
+    ],
+    "Secondary nitrate": [
+      "NO3-",
+      "NH4+",
+      "Mg2+",
+      "EC",
+      "Cd"
+    ],
+    "Secondary sulfate": [
+      "NH4+",
+      "SO42-",
+      "Sn",
+      "Na+",
+      "NO3-"
+    ],
+    "Heavy fuel oil": [
+      "V",
+      "Ni",
+      "Rb",
+      "Sn",
+      "Ca2+"
+    ],
+    "Sea-salt": [
+      "Na",
+      "Na+",
+      "Mg",
+      "Cl-",
+      "K"
+    ]
+  },
+  "tabpfn": {
+    "n_estimators": 8,
+    "auto_scale_n_estimators": false,
+    "fit_mode": "low_memory",
+    "memory_saving_mode": "auto",
+    "inference_precision": "auto",
+    "n_preprocessing_jobs": 1,
+    "show_progress_bar": false
+  },
+  "candidates": {
+    "xgboost": [
+      {
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 3,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.0,
+        "reg_lambda": 5.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 100,
+        "min_child_weight": 10,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 250,
+        "min_child_weight": 5,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 800,
+        "min_child_weight": 10,
+        "max_depth": 3,
+        "learning_rate": 0.015,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 800,
+        "min_child_weight": 3,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 800,
+        "min_child_weight": 10,
+        "max_depth": 6,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 800,
+        "min_child_weight": 5,
+        "max_depth": 4,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 250,
+        "min_child_weight": 1,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 800,
+        "min_child_weight": 1,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 100,
+        "min_child_weight": 5,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 100,
+        "min_child_weight": 1,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 10.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 800,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 250,
+        "min_child_weight": 10,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 500,
+        "min_child_weight": 3,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 100,
+        "min_child_weight": 3,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 250,
+        "min_child_weight": 1,
+        "max_depth": 4,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 100,
+        "min_child_weight": 3,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 500,
+        "min_child_weight": 10,
+        "max_depth": 5,
+        "learning_rate": 0.015,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 100,
+        "min_child_weight": 10,
+        "max_depth": 3,
+        "learning_rate": 0.015,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 100,
+        "min_child_weight": 1,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 500,
+        "min_child_weight": 5,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 0.8,
+        "reg_lambda": 1.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 100,
+        "min_child_weight": 3,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 800,
+        "min_child_weight": 5,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 5.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 250,
+        "min_child_weight": 10,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 1.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 500,
+        "min_child_weight": 5,
+        "max_depth": 2,
+        "learning_rate": 0.015,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 800,
+        "min_child_weight": 3,
+        "max_depth": 5,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 100,
+        "min_child_weight": 10,
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 10.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 100,
+        "min_child_weight": 10,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 1.0,
+        "n_estimators": 100,
+        "min_child_weight": 1,
+        "max_depth": 2,
+        "learning_rate": 0.015,
+        "colsample_bytree": 0.8
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.0,
+        "n_estimators": 500,
+        "min_child_weight": 3,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 0.65,
+        "reg_lambda": 10.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 250,
+        "min_child_weight": 10,
+        "max_depth": 5,
+        "learning_rate": 0.015,
+        "colsample_bytree": 1.0
+      },
+      {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 250,
+        "min_child_weight": 1,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      }
+    ]
+  },
+  "locked_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "torch": "2.6.0+cu124",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.7.0",
+    "joblib": "1.5.3",
+    "tabpfn": "8.1.0"
+  },
+  "interpretation": "Chronological prediction against retrospective full-period PMF labels; no historical-only PMF refit",
+  "preprocessing": "raw NaN retained for native models; other models use training-fold observed mean/SD standardization, NaN->0, all-species missing flags; no median imputation",
+  "shared_input_control": "all11 baseline only, full historical pool, same10 model seeds; finite-input models are exact shared references",
+  "budget100": "single full-history model seed42 reference, not10 artificial repetitions",
+  "physical_labels": "preserve signs; never zero-fill unrecognized sources",
+  "cohort": {
+    "n_sites": 5,
+    "n_tasks": 25,
+    "n_data_sites": 5,
+    "n_data_rows": 451,
+    "historical_unique_samples": 359,
+    "test_unique_samples": 92,
+    "scope": "Swiss-only supplement, only TabPFN-3 and tuned XGBoost. No old results imported or merged."
+  },
+  "task_file": "data/tasks.json",
+  "quick_tasks": [
+    [
+      "BAS_UB",
+      "Road traffic"
+    ],
+    [
+      "BER_TR",
+      "Secondary nitrate"
+    ],
+    [
+      "ZUR_UB",
+      "Secondary sulfate"
+    ]
+  ],
+  "pilot_sites": [
+    "BAS_UB",
+    "ZUR_UB"
+  ],
+  "models": [
+    "tabpfn",
+    "xgboost"
+  ]
+}

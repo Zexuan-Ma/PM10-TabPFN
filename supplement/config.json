@@ -1,0 +1,138 @@
+{
+  "protocol": "pm10_frozen_chemical_modules_and_joint_label30_local_v2",
+  "models": [
+    "tabpfn",
+    "xgboost",
+    "catboost",
+    "rf"
+  ],
+  "model_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "sampling_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "modules": {
+    "secondary_inorganic_ions": [
+      "NO3-",
+      "SO42-",
+      "NH4+"
+    ],
+    "sea_salt_ions": [
+      "Na+",
+      "Cl-",
+      "Mg2+"
+    ],
+    "carbon_OC_EC": [
+      "OC",
+      "EC"
+    ],
+    "core_elements": [
+      "V",
+      "Ni",
+      "Al",
+      "Ti",
+      "Fe",
+      "Cr",
+      "Zn",
+      "Sn"
+    ],
+    "carbon_OC_EC_plus_LGA": [
+      "OC",
+      "EC",
+      "LGA"
+    ],
+    "all_water_soluble_ions": [
+      "Ca2+",
+      "K+",
+      "Mg2+",
+      "SO42-",
+      "NO3-",
+      "NH4+",
+      "Na+",
+      "Cl-"
+    ]
+  },
+  "primary_modules": [
+    "secondary_inorganic_ions",
+    "sea_salt_ions",
+    "carbon_OC_EC",
+    "core_elements"
+  ],
+  "additional_sensitivities": [
+    "carbon_OC_EC_plus_LGA",
+    "all_water_soluble_ions",
+    "published_top2"
+  ],
+  "bootstrap_repeats": 5000,
+  "bootstrap_seed": 42,
+  "prediction_absolute_tolerance": 1e-07,
+  "prediction_sigma_relative_tolerance": 1e-06,
+  "metric_rtol": 1e-06,
+  "metric_atol": 1e-07,
+  "default_threads": 2,
+  "job_timeout_seconds": 1800,
+  "checkpoint_sha256": "311ce18d97e9533d8585eaadafe040fbdd8070533209ed8696641dadc97a7301",
+  "training_versions": {
+    "pandas": [
+      "3.0.5"
+    ],
+    "numpy": [
+      "2.4.4",
+      "2.4.6"
+    ],
+    "scipy": [
+      "1.17.1"
+    ],
+    "scikit-learn": [
+      "1.9.0"
+    ],
+    "joblib": [
+      "1.5.3"
+    ],
+    "xgboost": [
+      "3.2.0"
+    ],
+    "catboost": [
+      "1.2.8"
+    ],
+    "tabpfn": [
+      "8.1.0"
+    ],
+    "torch": [
+      "2.6.0+cu124"
+    ]
+  },
+  "absolute_metric_unit": "unverified_stored_scale",
+  "normalizer": "full historical target population SD, ddof=0, fixed across all conditions",
+  "train_new_models": false,
+  "test_only_whole_column_NaN": true,
+  "clip_negative_predictions": false,
+  "baseline_policy": "same_environment_own_unmasked_v2",
+  "archive_comparison_policy": {
+    "tabpfn": "audit_only_after_confirmed_cross_environment_drift",
+    "xgboost": "strict_original_check",
+    "catboost": "strict_original_check",
+    "rf": "strict_original_check"
+  },
+  "local_execution_authorized_on": "2026-11-24",
+  "reference_interpretation": "all information-condition changes use current-environment own unmasked predictions; archived drift is separate audit evidence"
+}

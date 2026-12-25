@@ -1,0 +1,579 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "fractions": [
+    10,
+    30,
+    50,
+    70,
+    100
+  ],
+  "candidate_limit": 32,
+  "tuning_seed": 42,
+  "candidate_generation_seed": 20261104,
+  "cv_folds": 3,
+  "neural_max_epochs": 200,
+  "neural_patience": 20,
+  "threads_per_worker": 2,
+  "bootstrap_repeats": 5000,
+  "ranking": {
+    "Road traffic": [
+      "EC",
+      "Ca2+",
+      "Fe",
+      "Cr",
+      "Sn"
+    ],
+    "Biomass burning": [
+      "OC",
+      "LGA",
+      "K",
+      "EC",
+      "K+"
+    ],
+    "Crustal": [
+      "Al",
+      "Ti",
+      "Fe",
+      "Ca2+",
+      "Sn"
+    ],
+    "Industrial": [
+      "NH4+",
+      "Cr",
+      "NO3-",
+      "Zn",
+      "Rb"
+    ],
+    "Secondary nitrate": [
+      "NO3-",
+      "NH4+",
+      "Mg2+",
+      "EC",
+      "Cd"
+    ],
+    "Secondary sulfate": [
+      "NH4+",
+      "SO42-",
+      "Sn",
+      "Na+",
+      "NO3-"
+    ],
+    "Heavy fuel oil": [
+      "V",
+      "Ni",
+      "Rb",
+      "Sn",
+      "Ca2+"
+    ],
+    "Sea-salt": [
+      "Na",
+      "Na+",
+      "Mg",
+      "Cl-",
+      "K"
+    ]
+  },
+  "protocol": "pm10_16sites_catboost_rf_extension_20261119_py312_numpy244",
+  "models": [
+    "catboost",
+    "rf"
+  ],
+  "analysis_seed": 42,
+  "candidates": {
+    "catboost": [
+      {
+        "iterations": 300,
+        "depth": 4,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 3.0
+      },
+      {
+        "iterations": 600,
+        "depth": 6,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 4,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 3,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 600,
+        "depth": 4,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 4,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 100,
+        "depth": 4,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 100,
+        "depth": 8,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 8,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 300,
+        "depth": 3,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 300,
+        "depth": 4,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 100,
+        "depth": 4,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 300,
+        "depth": 4,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 300,
+        "depth": 3,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 3,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 100,
+        "depth": 3,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 100,
+        "depth": 4,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 100,
+        "depth": 8,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 300,
+        "depth": 8,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 4,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 300,
+        "depth": 8,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 600,
+        "depth": 8,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 100,
+        "depth": 8,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 600,
+        "depth": 6,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 600,
+        "depth": 6,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 6,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 100,
+        "depth": 4,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 600,
+        "depth": 4,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 3.0
+      },
+      {
+        "iterations": 300,
+        "depth": 6,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 1.0
+      },
+      {
+        "iterations": 300,
+        "depth": 6,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 1.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 100,
+        "depth": 8,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 10.0,
+        "random_strength": 0.0
+      },
+      {
+        "iterations": 600,
+        "depth": 3,
+        "learning_rate": 0.1,
+        "l2_leaf_reg": 3.0,
+        "random_strength": 1.0
+      }
+    ],
+    "rf": [
+      {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 12,
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "min_samples_leaf": 2,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 12,
+        "min_samples_leaf": 2,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "min_samples_leaf": 4,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": null,
+        "min_samples_leaf": 8,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 3,
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 12,
+        "min_samples_leaf": 4,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 5,
+        "min_samples_leaf": 8,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "max_features": 0.5
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 4,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": null,
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 400,
+        "max_depth": null,
+        "min_samples_leaf": 4,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "min_samples_leaf": 8,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "max_features": 0.75
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 3,
+        "min_samples_leaf": 8,
+        "max_features": 0.5
+      }
+    ]
+  },
+  "locked_versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "catboost": "1.2.8",
+    "joblib": "1.5.3"
+  },
+  "cohort": {
+    "n_sites": 16,
+    "n_tasks": 86,
+    "n_data_rows": 2102,
+    "sites": [
+      "BAI_UI",
+      "BAS_UB",
+      "BCN_UB",
+      "BER_TR",
+      "CA_UB",
+      "COIM_TR",
+      "COIM_UB",
+      "DEM_SUB",
+      "FLO_SUB",
+      "GIJ_UI",
+      "GRA_UB",
+      "MAD-EA_TR",
+      "MAG_UB",
+      "PAY_UB",
+      "PORT_TR",
+      "ZUR_UB"
+    ]
+  },
+  "quick_tasks": [
+    [
+      "BAI_UI",
+      "Industrial"
+    ],
+    [
+      "FLO_SUB",
+      "Sea-salt"
+    ],
+    [
+      "COIM_UB",
+      "Heavy fuel oil"
+    ],
+    [
+      "BAS_UB",
+      "Road traffic"
+    ]
+  ],
+  "task_file": "data/tasks.json",
+  "preprocessing": "Native numeric NaNs for both estimators; no imputation, scaling, missing indicators or target transformation. All-NaN columns are removed using current training rows only. CatBoost nan_mode=Min; RF squared_error native missing routing.",
+  "label_rules": "Preserve supplied finite signed PMF labels and signed predictions; no zero fill, clipping or unit conversion.",
+  "scope": "Add two models only; same original IDs, subsets and fixed later-period observations as archived TabPFN/XGBoost. Experiment3 is frozen-model test-only cumulative NaN masking.",
+  "interpretation": "Retrospective full-period PMF reference contributions; not independent truth and not historical-only PMF refitting.",
+  "mask_steps": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "required_python": [
+    3,
+    12
+  ]
+}
