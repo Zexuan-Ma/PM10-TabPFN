@@ -6,25 +6,7 @@ This repository contains the Python scripts and configurations used to study the
 
 **Start with the figures.** The [plotting script](figures/draw.py) runs on the included aggregate tables. The training and analysis scripts document the original batch workflows and require additional study inputs.
 
-[Figure 2](figures/rendered/Figure2_TNR_10pt_600dpi.png) · [Figure 3](figures/rendered/Figure3_TNR_10pt_600dpi.png) · [Experiments](experiments/) · [Supplementary analysis](supplement/) · [Statistical analysis](analysis/)
-
-## Redraw Figures 2 and 3
-
-Use a separate Python 3.8–3.11 environment with Times New Roman regular and bold installed. The plotting environment is independent of the training environments. From the repository root, run
-
-```bash
-python -m pip install -r figures/requirements.txt
-python figures/draw.py
-```
-
-The script reads the following files from `figures/` and writes PNGs to `figures/rendered/`. Running it replaces the two existing PNGs in that folder.
-
-| Output | Input files | Resolution |
-| --- | --- | --- |
-| Figure 2 · Historical labels | `Fig2a.csv`, `Fig2bc.csv`, `Fig2_palette.txt` | 4200 × 4500 px, 600 dpi |
-| Figure 3 · Chemical masking | `Fig3.csv` | 4200 × 3930 px, 600 dpi |
-
-No GPU, pretrained weights or sample-level records are needed for these two figures. The included plots were regenerated on Windows with Python 3.8, NumPy 1.23.0, Matplotlib 3.7.5 and Pillow 10.4.0. Font files and rendering libraries can affect pixel-level output.
+[Experiments](experiments/) · [Supplementary analysis](supplement/) · [Statistical analysis](analysis/)
 
 ## Study design
 
