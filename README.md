@@ -34,8 +34,6 @@ The species rankings and underlying study compilation come from [Liu et al. (202
 
 ## Inputs and environments
 
-The original experiments ran in separate batches. The initial batches cover a different cohort from the final analysis. The final cohort combines eight retained sites, five Swiss sites and three additional sites. The [archive merge script](experiments/merge_13_site_archives.py) handles the intermediate 13-site stage.
-
 Training and numerical analysis require the corresponding batch inputs, including chemical measurements and PMF reference values, task definitions, sampling assignments, manifests, and model resources. Some scripts also read archived predictions, experiment logs or fitted models. These files and third-party model weights are excluded. The only data files supplied for plotting are aggregate tables and a color scale.
 
 | Workload | Environment used for study runs |
